@@ -7,8 +7,8 @@
 </a>
 
 <p align="center">
-  <a href="mailto:nurmuhammedkanybekov4@gmail.com">Email</a>
   <a href="https://nurmuhammedkanybekov.github.io"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="mailto:nurmuhammedkanybekov4@gmail.com">Email</a>
   <a href="https://www.linkedin.com/in/nurmuhammed-kanybekov-52b189296">LinkedIn</a> &nbsp;·&nbsp;
 </p>
 
