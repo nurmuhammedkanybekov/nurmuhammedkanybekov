@@ -7,9 +7,9 @@
 </a>
 
 <p align="center">
+  <a href="mailto:nurmuhammedkanybekov4@gmail.com">Email</a>
   <a href="https://nurmuhammedkanybekov.github.io"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/nurmuhammed-kanybekov-52b189296">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:nurmuhammedkanybekov4@gmail.com">Email</a>
 </p>
 
 I'm a computer science student at ELTE in Budapest, originally from Kyrgyzstan. I build software that holds up: APIs, databases, access control, compilers and audio pipelines. I like problems that are a bit too hard for me, and I like shipping them.
